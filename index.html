@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PocketLedger - Know where every rupee goes</title>
+  <meta name="description" content="A fast, offline-first personal finance dashboard for web and mobile. Month-by-month insight, category breakdowns, dark mode. No accounts, no clutter." />
+  <meta property="og:title" content="PocketLedger - Know where every rupee goes" />
+  <meta property="og:description" content="An offline-first personal finance dashboard for web and mobile. React + React Native." />
+  <meta property="og:image" content="assets/dashboard-light.png" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2310b981'/%3E%3Ctext x='32' y='44' font-size='34' font-weight='bold' font-family='sans-serif' fill='white' text-anchor='middle'%3E%E2%82%B9%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Replace the href values marked APP_LINK with your live app / store URLs -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark">&#8377;</span> PocketLedger</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#platforms">Platforms</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="#" data-app-link>Open the demo</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <p class="eyebrow">Personal finance, minus the spreadsheet</p>
+        <h1>Know where <span class="accent">every rupee</span> goes.</h1>
+        <p class="lede">A fast, offline-first finance dashboard for the web and your phone. Month-by-month trends, category breakdowns and instant capture. No sign-ups, no data leaving your device.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#" data-app-link>Open the web demo</a>
+          <a class="btn btn-ghost" href="#platforms">Get it on mobile</a>
+        </div>
+        <ul class="stack-chips">
+          <li>React</li><li>React Native</li><li>Expo</li><li>Tailwind CSS</li><li>Recharts</li>
+        </ul>
+        <figure class="hero-shot">
+          <img src="assets/dashboard-dark.png" alt="PocketLedger dashboard in dark mode: stat cards, a six-month income versus expenses chart, and the transactions list" width="1440" height="900" loading="eager" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>Everything you need, nothing you don't</h2>
+        <p class="section-sub">Built to answer one question quickly: where did the money go this month?</p>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+            <h3>Offline-first</h3>
+            <p>Every transaction is stored on your device. It opens instantly, works on a train, and nothing syncs to a server you don't control.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+            <h3>Six-month trends</h3>
+            <p>Income against expenses for the last six months, side by side, so a drift in your spending shows up before it becomes a problem.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l6.5 3.5"/></svg></div>
+            <h3>Category clarity</h3>
+            <p>A clean breakdown of where the month went: rent, groceries, dining, transport. Top categories first, always.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div>
+            <h3>Capture in seconds</h3>
+            <p>Add an expense in a few taps: amount, category, done. On mobile it's a single bottom sheet, not a form marathon.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg></div>
+            <h3>Dark by design</h3>
+            <p>A calm dark theme on mobile, one-tap light and dark on the web. Numbers stay readable at 11pm.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12M6 8h12M14 3c0 5-3 5-8 5 5 0 8 0 8 6 0 4-2 7-8 7"/></svg></div>
+            <h3>Truly Indian rupees</h3>
+            <p>Proper lakh-and-crore grouping everywhere, from the stat cards to the charts. No comma salad.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screenshots" class="section section-alt">
+      <div class="container">
+        <h2>See it before you run it</h2>
+        <p class="section-sub">Real screens from the shipped apps, not mockups.</p>
+        <div class="shot-grid">
+          <figure class="shot">
+            <img src="assets/dashboard-light.png" alt="Light mode dashboard with charts and transactions" loading="lazy" />
+            <figcaption>Web dashboard, light mode</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/dashboard-dark.png" alt="Dark mode dashboard with charts and transactions" loading="lazy" />
+            <figcaption>Web dashboard, dark mode</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="assets/add-transaction.png" alt="Add transaction form with category selection" loading="lazy" />
+            <figcaption>Log an expense in seconds</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="platforms" class="section">
+      <div class="container">
+        <h2>One app, two platforms</h2>
+        <p class="section-sub">Same categories, same seed data, same design language, native where it counts.</p>
+        <div class="platform-grid">
+          <article class="platform">
+            <h3>Web</h3>
+            <p class="platform-desc">The full dashboard with charts, filters and history. Runs as a static site in any browser.</p>
+            <a class="btn btn-primary" href="#" data-app-link>Open the web app</a>
+          </article>
+          <article class="platform">
+            <h3>Android &amp; iOS</h3>
+            <p class="platform-desc">A native companion built with React Native and Expo, with on-device storage and one-tap capture.</p>
+            <a class="btn btn-ghost" href="#" data-store-link>Get the mobile app</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner">
+        <h2>Stop guessing about your money</h2>
+        <p>Open PocketLedger and see this month in under ten seconds.</p>
+        <a class="btn btn-primary btn-lg" href="#" data-app-link>Open the web demo</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span><span class="brand-mark brand-mark-sm">&#8377;</span> PocketLedger</span>
+      <span class="footer-note">A portfolio project by Kunal Vaidya - built with React, React Native and Expo.</span>
+      <!-- Add your GitHub / LinkedIn links here when you publish -->
+      <span class="footer-links"><a href="#">GitHub</a> &middot; <a href="#">LinkedIn</a></span>
+    </div>
+  </footer>
+
+  <script>
+    // Subtle: shadow the nav once the page scrolls.
+    const nav = document.querySelector('.nav')
+    addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), { passive: true })
+    // Smooth in-page navigation.
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+      a.addEventListener('click', (e) => {
+        const id = a.getAttribute('href')
+        if (id.length > 1) document.getElementById(id.slice(1))?.scrollIntoView({ behavior: 'smooth' })
+      })
+    })
+  </script>
+</body>
+</html>
