@@ -1,4 +1,3 @@
-.DS_Store
-site_desktop.png
-site_mobile.png
-shot_*.png
+node_modules/
+test-results/
+playwright-report/

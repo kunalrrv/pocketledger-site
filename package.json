@@ -1,0 +1,23 @@
+{
+  "name": "pocketledger-site",
+  "version": "1.0.0",
+  "description": "A single static page (HTML + CSS + a few lines of JS, no build step) that markets the PocketLedger web and mobile apps.",
+  "scripts": {
+    "test": "vitest run && playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kunalrrv/pocketledger-site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kunalrrv/pocketledger-site/issues"
+  },
+  "homepage": "https://github.com/kunalrrv/pocketledger-site#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "vitest": "^3.2.7"
+  }
+}
